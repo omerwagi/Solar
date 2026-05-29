@@ -1,0 +1,1968 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>Shams Al Ofuq Energy Solutions | Solar Energy Sharjah UAE</title>
+    <meta name="description" content="Premium solar energy solutions in Sharjah, UAE. Shams Al Ofuq Energy Solutions L.L.C. provides expert solar installations, off-grid power, and green energy systems.">
+    <meta name="keywords" content="Solar Energy Sharjah, Solar Panels UAE, Shams Al Ofuq, Solar Energy Solutions, Green Energy UAE, Renewable Energy Dubai">
+    <link rel="canonical" href="https://shamsalofuq.ae">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ==========================================
+           DESIGN SYSTEM & CUSTOM PROPERTIES
+           ========================================== */
+        :root {
+            /* Theme Colors (Inspired by Shams Al Ofuq Logo) */
+            --color-primary-blue: #004ecc;
+            --color-primary-blue-rgb: 0, 78, 204;
+            --color-secondary-blue: #002266;
+            --color-accent-orange: #ff8c00;
+            --color-accent-orange-rgb: 255, 140, 0;
+            --color-accent-amber: #ffaa00;
+            --color-light-bg: #f5f8fc;
+            --color-dark-bg: #070d1e;
+            --color-card-bg: rgba(255, 255, 255, 0.03);
+            --color-card-border: rgba(255, 255, 255, 0.08);
+            --color-text-dark: #0f172a;
+            --color-text-muted: #64748b;
+            --color-text-white: #ffffff;
+            --color-text-white-muted: #94a3b8;
+            
+            /* Typography & Fonts */
+            --font-english: 'Outfit', sans-serif;
+            --font-arabic: 'Cairo', sans-serif;
+            --font-family: var(--font-english);
+            
+            /* Structural Variables */
+            --header-height: 85px;
+            --border-radius-sm: 8px;
+            --border-radius-md: 16px;
+            --border-radius-lg: 24px;
+            --transition-smooth: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+            --transition-bounce: all 0.5s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Language-specific tweaks */
+        html[lang="ar"] {
+            --font-family: var(--font-arabic);
+        }
+
+        /* ==========================================
+           BASE RESET & STYLING
+           ========================================== */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            border: 0;
+            outline: none;
+            text-decoration: none;
+            list-style: none;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            font-size: 16px;
+            overflow-x: hidden;
+            background-color: var(--color-dark-bg);
+            color: var(--color-text-white);
+            font-family: var(--font-family);
+        }
+
+        body {
+            line-height: 1.6;
+            overflow-x: hidden;
+            font-family: var(--font-family);
+            background-color: var(--color-dark-bg);
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            color: var(--color-text-white);
+            font-weight: 700;
+            line-height: 1.25;
+        }
+
+        p {
+            color: var(--color-text-white-muted);
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1280px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+
+        /* ==========================================
+           REUSABLE UTILITIES & EFFECTS
+           ========================================== */
+        .glass-panel {
+            background: rgba(7, 13, 30, 0.8);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+            border-bottom: 1px solid var(--color-card-border);
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.02);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid var(--color-card-border);
+            border-radius: var(--border-radius-md);
+            transition: var(--transition-smooth);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 140, 0, 0.3);
+            background: rgba(255, 255, 255, 0.04);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        .accent-gradient-text {
+            background: linear-gradient(135deg, var(--color-accent-amber) 0%, var(--color-accent-orange) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .solar-gradient-bg {
+            background: linear-gradient(135deg, var(--color-primary-blue) 0%, var(--color-secondary-blue) 100%);
+        }
+
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0.8rem 2.2rem;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: var(--transition-bounce);
+            position: relative;
+            overflow: hidden;
+            font-family: inherit;
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, var(--color-accent-orange) 0%, var(--color-accent-amber) 100%);
+            color: var(--color-text-dark);
+            box-shadow: 0 4px 15px rgba(255, 140, 0, 0.3);
+        }
+
+        .btn-primary:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 25px rgba(255, 140, 0, 0.5);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            border: 2px solid var(--color-primary-blue);
+            color: var(--color-text-white);
+        }
+
+        .btn-secondary:hover {
+            background: var(--color-primary-blue);
+            box-shadow: 0 4px 15px rgba(0, 78, 204, 0.4);
+            transform: scale(1.05);
+        }
+
+        /* SVG Background Glow Nodes */
+        .glow-sphere {
+            position: absolute;
+            width: 500px;
+            height: 500px;
+            border-radius: 50%;
+            background: radial-gradient(circle, rgba(255, 140, 0, 0.12) 0%, rgba(0, 0, 0, 0) 70%);
+            z-index: -1;
+            filter: blur(50px);
+            pointer-events: none;
+        }
+
+        /* Section Layouts */
+        section {
+            padding: 7rem 0;
+            position: relative;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+
+        .section-header h2 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+
+        .section-header p {
+            font-size: 1.1rem;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        /* RTL Specific alignment fixes */
+        html[dir="rtl"] .nav-links {
+            flex-direction: row-reverse;
+        }
+
+        /* ==========================================
+           HEADER / NAVIGATION
+           ========================================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: var(--header-height);
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            transition: var(--transition-smooth);
+        }
+
+        header.scrolled {
+            background: rgba(7, 13, 30, 0.95);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            height: 75px;
+        }
+
+        .header-container {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+        }
+
+        /* Logo rendering */
+        .logo-wrap {
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+        }
+
+        .logo-img-wrapper {
+            background: white;
+            padding: 4px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-img {
+            height: 48px;
+            width: auto;
+            object-fit: contain;
+        }
+
+        /* Nav links */
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 2.5rem;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+        }
+
+        .nav-links a {
+            color: var(--color-text-white-muted);
+            font-size: 0.95rem;
+            font-weight: 500;
+            transition: var(--transition-smooth);
+            position: relative;
+            padding: 0.5rem 0;
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--color-accent-orange);
+            transition: var(--transition-smooth);
+        }
+
+        .nav-links a:hover {
+            color: var(--color-text-white);
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 1.5rem;
+        }
+
+        /* Language Switcher */
+        .lang-btn {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid var(--color-card-border);
+            color: var(--color-text-white);
+            padding: 0.5rem 1.1rem;
+            border-radius: 50px;
+            font-weight: 600;
+            font-size: 0.85rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            transition: var(--transition-smooth);
+        }
+
+        .lang-btn:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-color: var(--color-accent-orange);
+        }
+
+        /* Responsive menu button */
+        .menu-toggle {
+            display: none;
+            flex-direction: column;
+            gap: 6px;
+            cursor: pointer;
+            z-index: 1001;
+        }
+
+        .menu-toggle span {
+            width: 28px;
+            height: 3px;
+            background-color: var(--color-text-white);
+            border-radius: 4px;
+            transition: var(--transition-smooth);
+        }
+
+        /* ==========================================
+           HERO SECTION
+           ========================================== */
+        .hero {
+            height: 100vh;
+            min-height: 800px;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding-top: var(--header-height);
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 80% 20%, rgba(255, 140, 0, 0.12) 0%, transparent 40%),
+                radial-gradient(circle at 10% 80%, rgba(0, 78, 204, 0.15) 0%, transparent 50%);
+            z-index: -1;
+        }
+
+        /* Grid Background Pattern */
+        .hero-grid-bg {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.015) 1px, transparent 1px),
+                              linear-gradient(90deg, rgba(255, 255, 255, 0.015) 1px, transparent 1px);
+            background-size: 50px 50px;
+            background-position: center center;
+            z-index: -2;
+        }
+
+        .hero-container {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            align-items: center;
+            gap: 4rem;
+            width: 100%;
+        }
+
+        .hero-content {
+            z-index: 1;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 140, 0, 0.1);
+            border: 1px solid rgba(255, 140, 0, 0.25);
+            padding: 0.5rem 1.2rem;
+            border-radius: 50px;
+            margin-bottom: 1.5rem;
+            color: var(--color-accent-amber);
+            font-size: 0.9rem;
+            font-weight: 600;
+        }
+
+        .hero-content h1 {
+            font-size: 3.8rem;
+            line-height: 1.15;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero-content p {
+            font-size: 1.2rem;
+            margin-bottom: 2.5rem;
+            max-width: 600px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        /* Interactive 3D/Floating Solar Element */
+        .hero-graphics {
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .solar-orb-wrapper {
+            position: relative;
+            width: 320px;
+            height: 320px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .solar-orb {
+            position: absolute;
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: radial-gradient(circle, #ffe100 0%, #ff8c00 70%, #ff4b00 100%);
+            box-shadow: 
+                0 0 50px rgba(255, 140, 0, 0.6),
+                0 0 100px rgba(255, 140, 0, 0.4),
+                inset 0 0 25px rgba(255, 255, 255, 0.8);
+            animation: pulse-glow 4s ease-in-out infinite alternate;
+        }
+
+        .solar-ring {
+            position: absolute;
+            border: 2px dashed rgba(255, 255, 255, 0.15);
+            border-radius: 50%;
+            animation: spin 30s linear infinite;
+        }
+
+        .solar-ring-1 {
+            width: 280px;
+            height: 280px;
+            animation-duration: 20s;
+        }
+
+        .solar-ring-2 {
+            width: 360px;
+            height: 360px;
+            animation-duration: 40s;
+            animation-direction: reverse;
+        }
+
+        /* Floating solar cells */
+        .floating-cell {
+            position: absolute;
+            background: rgba(0, 78, 204, 0.2);
+            border: 1px solid rgba(0, 78, 204, 0.4);
+            backdrop-filter: blur(8px);
+            padding: 10px;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 70px;
+            height: 70px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .cell-1 { top: -20px; right: 30px; animation-delay: 0s; }
+        .cell-2 { bottom: 20px; left: -20px; animation-delay: 2s; }
+        .cell-3 { bottom: -40px; right: 80px; animation-delay: 4s; }
+
+        /* Animations */
+        @keyframes pulse-glow {
+            0% { transform: scale(0.95); box-shadow: 0 0 40px rgba(255, 140, 0, 0.5), 0 0 80px rgba(255, 140, 0, 0.3); }
+            100% { transform: scale(1.05); box-shadow: 0 0 60px rgba(255, 140, 0, 0.8), 0 0 120px rgba(255, 140, 0, 0.5); }
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-15px) rotate(5deg); }
+            100% { transform: translateY(0px) rotate(0deg); }
+        }
+
+        @keyframes spin {
+            100% { transform: rotate(360deg); }
+        }
+
+        /* ==========================================
+           ABOUT US SECTION
+           ========================================== */
+        .about {
+            background-color: #050a18;
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 5rem;
+            align-items: center;
+        }
+
+        .about-image-stack {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+
+        .about-main-image {
+            width: 90%;
+            height: 420px;
+            border-radius: var(--border-radius-lg);
+            border: 2px solid var(--color-card-border);
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .about-main-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .about-main-image:hover img {
+            transform: scale(1.03);
+        }
+
+        .about-image-badge {
+            position: absolute;
+            bottom: -20px;
+            right: 0px;
+            background: var(--color-primary-blue);
+            padding: 1.2rem 1.8rem;
+            border-radius: var(--border-radius-md);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            border: 1px solid rgba(255,255,255,0.1);
+            text-align: center;
+            z-index: 10;
+        }
+
+        html[dir="rtl"] .about-image-badge {
+            right: auto;
+            left: 0px;
+        }
+
+        .about-image-badge h4 {
+            font-size: 2.2rem;
+            color: var(--color-accent-amber);
+            line-height: 1;
+        }
+
+        .about-image-badge p {
+            font-size: 0.8rem;
+            color: var(--color-text-white);
+            margin-top: 0.2rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .about-content h3 {
+            font-size: 2.2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .about-content p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            line-height: 1.7;
+        }
+
+        /* Pillars grid */
+        .about-pillars {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+        }
+
+        .pillar-card {
+            padding: 1.5rem;
+        }
+
+        .pillar-icon {
+            width: 45px;
+            height: 45px;
+            background: rgba(255, 140, 0, 0.15);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            color: var(--color-accent-orange);
+        }
+
+        .pillar-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .pillar-card p {
+            font-size: 0.9rem;
+        }
+
+        /* ==========================================
+           SOLAR SOLUTIONS GALLERY
+           ========================================== */
+        .solutions-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .product-card {
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+        }
+
+        .product-img-box {
+            width: 100%;
+            height: 250px;
+            background: rgba(255,255,255,0.01);
+            border-bottom: 1px solid var(--color-card-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .product-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: var(--transition-smooth);
+        }
+
+        .product-card:hover .product-img-box img {
+            transform: scale(1.05);
+        }
+
+        .product-details {
+            padding: 2rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .product-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 1rem;
+        }
+
+        .product-price {
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--color-accent-amber);
+        }
+
+        .product-tag {
+            font-size: 0.75rem;
+            font-weight: 700;
+            background: rgba(0, 78, 204, 0.2);
+            border: 1px solid rgba(0, 78, 204, 0.4);
+            color: #94c1ff;
+            padding: 0.3rem 0.8rem;
+            border-radius: 50px;
+            text-transform: uppercase;
+        }
+
+        .product-details h3 {
+            font-size: 1.4rem;
+            margin-bottom: 0.8rem;
+            color: var(--color-text-white);
+        }
+
+        .product-details p {
+            font-size: 0.95rem;
+            margin-bottom: 1.8rem;
+            flex-grow: 1;
+        }
+
+        .product-action-btn {
+            width: 100%;
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            color: var(--color-text-white);
+            padding: 0.8rem;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: var(--transition-smooth);
+            text-align: center;
+        }
+
+        .product-action-btn:hover {
+            background: var(--color-primary-blue);
+            border-color: var(--color-primary-blue);
+            box-shadow: 0 5px 15px rgba(0, 78, 204, 0.3);
+        }
+
+        /* ==========================================
+           TESTIMONIALS (REVIEWS) SECTION
+           ========================================== */
+        .reviews {
+            background-color: #050a18;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .review-card {
+            padding: 2.5rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .stars-row {
+            color: var(--color-accent-amber);
+            display: flex;
+            gap: 0.2rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .review-text {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            font-style: italic;
+        }
+
+        .reviewer-info {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .reviewer-avatar {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            border: 2px solid var(--color-accent-orange);
+            overflow: hidden;
+        }
+
+        .reviewer-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .reviewer-details h4 {
+            font-size: 1rem;
+            color: var(--color-text-white);
+        }
+
+        .reviewer-details p {
+            font-size: 0.8rem;
+            color: var(--color-text-white-muted);
+        }
+
+        /* ==========================================
+           TEAM SECTION
+           ========================================== */
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2.5rem;
+        }
+
+        .team-card {
+            padding: 2rem;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .team-avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin-bottom: 1.5rem;
+            border: 3px solid rgba(0, 78, 204, 0.4);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: var(--transition-bounce);
+        }
+
+        .team-card:hover .team-avatar {
+            transform: scale(1.08);
+            border-color: var(--color-accent-orange);
+        }
+
+        .team-avatar img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .team-card h3 {
+            font-size: 1.25rem;
+            margin-bottom: 0.4rem;
+        }
+
+        .team-card p {
+            font-size: 0.9rem;
+            color: var(--color-accent-amber);
+            font-weight: 600;
+        }
+
+        /* ==========================================
+           CONTACT & INQUIRY FORM (with Google Maps)
+           ========================================== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 0.95fr 1.05fr;
+            gap: 5rem;
+            align-items: stretch;
+        }
+
+        .contact-info-column {
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .contact-subtitle {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--color-accent-orange);
+            font-weight: 700;
+            margin-bottom: 1rem;
+            display: block;
+        }
+
+        .contact-info-column h2 {
+            font-size: 2.6rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .contact-info-column p {
+            font-size: 1.1rem;
+            margin-bottom: 2.5rem;
+        }
+
+        .info-item-list {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        .info-card {
+            display: flex;
+            gap: 1.5rem;
+            align-items: flex-start;
+        }
+
+        .info-card-icon {
+            width: 50px;
+            height: 50px;
+            border-radius: 12px;
+            background: rgba(0, 78, 204, 0.15);
+            border: 1px solid rgba(0, 78, 204, 0.3);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-primary-blue);
+            flex-shrink: 0;
+        }
+
+        .info-card-details h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.3rem;
+        }
+
+        .info-card-details p, .info-card-details a {
+            font-size: 0.95rem;
+            color: var(--color-text-white-muted);
+            transition: var(--transition-smooth);
+        }
+
+        .info-card-details a:hover {
+            color: var(--color-accent-orange);
+        }
+
+        /* Embedded Map Styling */
+        .map-wrapper {
+            width: 100%;
+            height: 320px;
+            border-radius: var(--border-radius-md);
+            overflow: hidden;
+            border: 1px solid var(--color-card-border);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Modern Form Inputs with Floating Labels & Effects */
+        .contact-form-wrap {
+            padding: 3.5rem 3rem;
+            position: relative;
+        }
+
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 1.5rem;
+        }
+
+        .form-group {
+            position: relative;
+            margin-bottom: 2rem;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 1.1rem 1.5rem;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            color: var(--color-text-white);
+            font-family: inherit;
+            font-size: 1rem;
+            transition: var(--transition-smooth);
+        }
+
+        .form-input:focus {
+            border-color: var(--color-accent-orange);
+            background: rgba(255, 255, 255, 0.05);
+            box-shadow: 0 0 15px rgba(255, 140, 0, 0.15);
+        }
+
+        .form-label {
+            position: absolute;
+            left: 1.5rem;
+            top: 1.1rem;
+            color: var(--color-text-white-muted);
+            transition: var(--transition-smooth);
+            pointer-events: none;
+            font-size: 1rem;
+        }
+
+        /* Floating effect */
+        .form-input:focus ~ .form-label,
+        .form-input:not(:placeholder-shown) ~ .form-label {
+            top: -0.65rem;
+            left: 1rem;
+            font-size: 0.75rem;
+            padding: 0 0.5rem;
+            background: var(--color-dark-bg);
+            color: var(--color-accent-orange);
+            border-radius: 4px;
+        }
+
+        /* Alignments for RTL floating labels */
+        html[dir="rtl"] .form-label {
+            left: auto;
+            right: 1.5rem;
+        }
+
+        html[dir="rtl"] .form-input:focus ~ .form-label,
+        html[dir="rtl"] .form-input:not(:placeholder-shown) ~ .form-label {
+            right: 1rem;
+            left: auto;
+        }
+
+        textarea.form-input {
+            min-height: 150px;
+            resize: vertical;
+        }
+
+        /* Success dialog inside form */
+        .form-success-alert {
+            display: none;
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.3);
+            color: #34d399;
+            padding: 1.5rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        /* ==========================================
+           FOOTER
+           ========================================== */
+        footer {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding: 5rem 0 3rem;
+            background-color: var(--color-dark-bg);
+            position: relative;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr 1fr;
+            gap: 4rem;
+            margin-bottom: 4rem;
+        }
+
+        .footer-logo-desc p {
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+            max-width: 320px;
+        }
+
+        .footer-links h4, .footer-gallery h4 {
+            font-size: 1.15rem;
+            margin-bottom: 1.8rem;
+            position: relative;
+            padding-bottom: 0.5rem;
+        }
+
+        .footer-links h4::after, .footer-gallery h4::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 30px;
+            height: 2px;
+            background: var(--color-accent-orange);
+        }
+
+        html[dir="rtl"] .footer-links h4::after, html[dir="rtl"] .footer-gallery h4::after {
+            left: auto;
+            right: 0;
+        }
+
+        .footer-links ul {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+
+        .footer-links a {
+            color: var(--color-text-white-muted);
+            transition: var(--transition-smooth);
+            font-size: 0.95rem;
+        }
+
+        .footer-links a:hover {
+            color: var(--color-accent-orange);
+            padding-left: 5px;
+        }
+
+        html[dir="rtl"] .footer-links a:hover {
+            padding-left: 0;
+            padding-right: 5px;
+        }
+
+        /* Miniature project gallery in footer using uploaded solar field assets */
+        .footer-gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 0.8rem;
+        }
+
+        .footer-gallery-thumb {
+            aspect-ratio: 1;
+            background: rgba(255,255,255,0.02);
+            border: 1px solid var(--color-card-border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .footer-gallery-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.75;
+            transition: var(--transition-smooth);
+        }
+
+        .footer-gallery-thumb:hover img {
+            opacity: 1;
+            transform: scale(1.08);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.05);
+            padding-top: 2rem;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+
+        .footer-bottom p {
+            font-size: 0.9rem;
+        }
+
+        .social-row {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .social-circle {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background: rgba(255,255,255,0.03);
+            border: 1px solid var(--color-card-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--color-text-white-muted);
+            transition: var(--transition-bounce);
+        }
+
+        .social-circle:hover {
+            background: var(--color-accent-orange);
+            color: var(--color-text-dark);
+            transform: translateY(-3px) scale(1.08);
+        }
+
+        /* ==========================================
+           RESPONSIVE STYLING (MOBILE FIRST)
+           ========================================== */
+        @media (max-width: 1024px) {
+            .hero-container, .about-grid, .contact-grid {
+                grid-template-columns: 1fr;
+                gap: 4rem;
+            }
+
+            .hero {
+                height: auto;
+                padding: 10rem 0 6rem;
+            }
+
+            .hero-graphics {
+                order: -1;
+            }
+
+            .about-main-image {
+                width: 100%;
+                height: 380px;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        @media (max-width: 768px) {
+            :root {
+                --header-height: 75px;
+            }
+
+            .section-header h2 {
+                font-size: 2.2rem;
+            }
+
+            .hero-content h1 {
+                font-size: 2.8rem;
+            }
+
+            /* Responsive Mobile Nav drawer */
+            .menu-toggle {
+                display: flex;
+            }
+
+            .nav-links {
+                position: fixed;
+                top: var(--header-height);
+                left: 0;
+                width: 100%;
+                height: calc(100vh - var(--header-height));
+                background: var(--color-dark-bg);
+                flex-direction: column !important;
+                align-items: center;
+                justify-content: center;
+                gap: 2.5rem;
+                padding: 2rem;
+                transform: translateX(100%);
+                transition: var(--transition-smooth);
+                z-index: 999;
+                border-top: 1px solid rgba(255,255,255,0.05);
+            }
+
+            /* For RTL Mobile slide in */
+            html[dir="rtl"] .nav-links {
+                transform: translateX(-100%);
+            }
+
+            .nav-links.active {
+                transform: translateX(0) !important;
+            }
+
+            .form-row-2 {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .footer-grid {
+                grid-template-columns: 1fr;
+                gap: 3rem;
+            }
+
+            .contact-form-wrap {
+                padding: 2.5rem 1.5rem;
+            }
+        }
+
+        /* Animations for active toggle menu */
+        .menu-toggle.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+        .menu-toggle.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .menu-toggle.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Glow background highlights -->
+    <div class="glow-sphere" style="top: 10%; left: -5%;"></div>
+    <div class="glow-sphere" style="top: 50%; right: -5%;"></div>
+
+    <!-- ==========================================
+       HEADER
+       ========================================== -->
+    <header id="main-header" class="glass-panel">
+        <div class="container header-container">
+            <!-- Brand Logo with your exact uploaded image logo -->
+            <a href="#" class="logo-wrap">
+                <div class="logo-img-wrapper">
+                    <img src="images/logo.jpg" alt="Shams Al Ofuq Logo" class="logo-img">
+                </div>
+            </a>
+
+            <!-- Navigation Bar -->
+            <nav id="nav-bar">
+                <div class="nav-links" id="nav-links">
+                    <a href="#" data-translation="nav-home">Home</a>
+                    <a href="#about" data-translation="nav-about">About Us</a>
+                    <a href="#solutions" data-translation="nav-solutions">Solutions</a>
+                    <a href="#reviews" data-translation="nav-reviews">Reviews</a>
+                    <a href="#contact" data-translation="nav-contact">Contact Us</a>
+                </div>
+
+                <div class="nav-actions">
+                    <!-- Language switcher button -->
+                    <button class="lang-btn" id="lang-switch-btn" onclick="toggleLanguage()">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        <span id="lang-text">العربية</span>
+                    </button>
+
+                    <!-- Mobile Drawer Toggle -->
+                    <div class="menu-toggle" id="menu-toggle-btn" onclick="toggleMobileMenu()">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==========================================
+       HERO SECTION
+       ========================================== -->
+    <section class="hero">
+        <div class="hero-grid-bg"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" class="accent-orange"><path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10zM12 6a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3zm1 5v5h-2v-5h2z"/></svg>
+                    <span data-translation="hero-badge-text">Sharjah, UAE Energy Partner</span>
+                </div>
+                <h1 data-translation="hero-heading">Powering the Future with <span class="accent-gradient-text">Solar Energy</span></h1>
+                <p data-translation="hero-subheading">Shams Al Ofuq Energy Solutions L.L.C. engineers state-of-the-art solar configurations tailored for desert landscapes and industrial facilities across the UAE.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary" data-translation="hero-cta-primary">Request a Free Quote</a>
+                    <a href="#solutions" class="btn btn-secondary" data-translation="hero-cta-secondary">Explore Solutions</a>
+                </div>
+            </div>
+            <div class="hero-graphics">
+                <div class="solar-orb-wrapper">
+                    <!-- Glowing CSS Sun -->
+                    <div class="solar-orb"></div>
+                    <!-- Rotating Decorative Solar rings -->
+                    <div class="solar-ring solar-ring-1"></div>
+                    <div class="solar-ring solar-ring-2"></div>
+                    
+                    <!-- Floating solar nodes representing the photo panels -->
+                    <div class="floating-cell cell-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ff8c00" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/></svg>
+                    </div>
+                    <div class="floating-cell cell-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffe100" stroke-width="2"><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+                    </div>
+                    <div class="floating-cell cell-3">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#0082ff" stroke-width="2"><path d="M12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22Z"/><path d="M12 2V12L17 14.5"/></svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       ABOUT US SECTION
+       ========================================== -->
+    <section class="about" id="about">
+        <div class="container about-grid">
+            <div class="about-image-stack">
+                <!-- Visual box displaying real solar panel field photo uploaded by user -->
+                <div class="about-main-image glass-card">
+                    <img src="images/project_1.jpg" alt="Desert Solar installation in Sharjah, UAE">
+                </div>
+                <div class="about-image-badge">
+                    <h4>100%</h4>
+                    <p data-translation="about-badge-sub">Clean Energy</p>
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="contact-subtitle" data-translation="about-section-tag">Empowering Sharjah</span>
+                <h3 data-translation="about-heading">Providing reliable, sustainable solar energy networks since inception</h3>
+                <p data-translation="about-paragraph-1">Located in the vibrant business hub of Sharjah, UAE, Shams Al Ofuq Energy Solutions L.L.C. stands at the forefront of the green revolution. We customize robust photovoltaic systems, battery storages, and advanced microgrids engineered to withstand high temperatures and optimize efficiency.</p>
+                
+                <!-- Main Pillars of values -->
+                <div class="about-pillars">
+                    <div class="pillar-card glass-card">
+                        <div class="pillar-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+                        </div>
+                        <h4 data-translation="pillar-1-title">Engineered to Last</h4>
+                        <p data-translation="pillar-1-desc">Built with desert-grade durability to operate in high-temperature environments.</p>
+                    </div>
+                    <div class="pillar-card glass-card">
+                        <div class="pillar-icon">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        </div>
+                        <h4 data-translation="pillar-2-title">Maximum Efficiency</h4>
+                        <p data-translation="pillar-2-desc">State of the art solar arrays maximizing kilowatt-hour return on your assets.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       SOLAR SOLUTIONS / PRODUCTS GALLERY
+       ========================================== -->
+    <section class="solutions" id="solutions">
+        <div class="container">
+            <div class="section-header">
+                <span class="contact-subtitle" data-translation="solutions-tag">Optimized Products</span>
+                <h2 data-translation="solutions-heading">Our Flagship Solar Systems</h2>
+                <p data-translation="solutions-subheading">Choose high-efficiency solar hardware designed to unlock renewable power capacity for commercial, residential, or off-grid purposes.</p>
+            </div>
+
+            <div class="solutions-grid">
+                <!-- Product Card 1 -->
+                <div class="product-card glass-card">
+                    <div class="product-img-box">
+                        <img src="images/product_panel.png" alt="Al Ofuq Solar PV Array - 450W">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-meta">
+                            <span class="product-tag" data-translation="product-1-tag">Industrial</span>
+                            <span class="product-price" data-translation="product-1-price">AED 12,500</span>
+                        </div>
+                        <h3 data-translation="product-1-title">Al Ofuq Solar PV Array - 450W</h3>
+                        <p data-translation="product-1-desc">A premium mono-crystalline solar module designed for maximum energy generation under intense Gulf desert ambient heat levels.</p>
+                        <button class="product-action-btn" onclick="openFormForProduct('Al Ofuq Solar PV Array - 450W')" data-translation="product-cta">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 2 -->
+                <div class="product-card glass-card">
+                    <div class="product-img-box">
+                        <img src="images/product_battery.png" alt="SmartGrid Lithium Storage (15kWh)">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-meta">
+                            <span class="product-tag" data-translation="product-2-tag">Hybrid / Storage</span>
+                            <span class="product-price" data-translation="product-2-price">AED 24,900</span>
+                        </div>
+                        <h3 data-translation="product-2-title">SmartGrid Lithium Storage (15kWh)</h3>
+                        <p data-translation="product-2-desc">Intelligent, space-efficient battery reserve providing uninterrupted off-grid capability and load shifting logic for smart microgrids.</p>
+                        <button class="product-action-btn" onclick="openFormForProduct('SmartGrid Lithium Storage (15kWh)')" data-translation="product-cta">Inquire Now</button>
+                    </div>
+                </div>
+
+                <!-- Product Card 3 -->
+                <div class="product-card glass-card">
+                    <div class="product-img-box">
+                        <img src="images/product_inverter.png" alt="Al Ofuq High-Efficiency Inverter">
+                    </div>
+                    <div class="product-details">
+                        <div class="product-meta">
+                            <span class="product-tag" data-translation="product-3-tag">Utility / Control</span>
+                            <span class="product-price" data-translation="product-3-price">AED 8,200</span>
+                        </div>
+                        <h3 data-translation="product-3-title">Al Ofuq High-Efficiency Inverter</h3>
+                        <p data-translation="product-3-desc">State of the art power converter incorporating advanced MPPT algorithms for ultimate solar harvesting yields and smart grid connectivity.</p>
+                        <button class="product-action-btn" onclick="openFormForProduct('Al Ofuq High-Efficiency Inverter')" data-translation="product-cta">Inquire Now</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       TESTIMONIALS (REVIEWS) SECTION
+       ========================================== -->
+    <section class="reviews" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <span class="contact-subtitle" data-translation="reviews-tag">Customer Feedback</span>
+                <h2 data-translation="reviews-heading">Trusted by UAE Enterprises</h2>
+                <p data-translation="reviews-subheading">Here is what industrial managers and residential owners in Sharjah say about our solar energy installation quality.</p>
+            </div>
+
+            <div class="reviews-grid">
+                <!-- Review 1 -->
+                <div class="review-card glass-card">
+                    <div>
+                        <div class="stars-row">
+                            <!-- Star SVGs -->
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="review-text" data-translation="review-1-text">"Shams Al Ofuq transformed our factory energy plan completely. Our power bill decreased by 40% in just three months. High professionalism and expert engineering team in Sharjah!"</p>
+                    </div>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">
+                            <img src="images/client.png" alt="Emirati Client Avatar">
+                        </div>
+                        <div class="reviewer-details">
+                            <h4 data-translation="review-1-name">Tariq Al-Mansoori</h4>
+                            <p data-translation="review-1-title">Factory Operations Director, Sharjah</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Review 2 -->
+                <div class="review-card glass-card">
+                    <div>
+                        <div class="stars-row">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg>
+                        </div>
+                        <p class="review-text" data-translation="review-2-text">"Outstanding service! The off-grid desert solar solution is robust and operates perfectly. They handled approvals, logistics, and engineering beautifully."</p>
+                    </div>
+                    <div class="reviewer-info">
+                        <div class="reviewer-avatar">
+                            <img src="images/client.png" style="filter: hue-rotate(90deg);" alt="Client Avatar">
+                        </div>
+                        <div class="reviewer-details">
+                            <h4 data-translation="review-2-name">Fatima Al-Hashimi</h4>
+                            <p data-translation="review-2-title">Sustainable Ranch Owner, Sharjah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       ENGINEERS / TEAM SECTION
+       ========================================== -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="contact-subtitle" data-translation="team-tag">Our Experts</span>
+                <h2 data-translation="team-heading">Meet Our Engineers</h2>
+                <p data-translation="team-subheading">A team of certified sustainable energy engineering professionals delivering clean grids across Sharjah.</p>
+            </div>
+
+            <div class="team-grid">
+                <!-- Team Member 1 -->
+                <div class="team-card glass-card">
+                    <div class="team-avatar">
+                        <img src="images/worker.png" alt="Solar Engineering Specialist">
+                    </div>
+                    <h3 data-translation="team-1-name">Eng. Youssef Mahmoud</h3>
+                    <p data-translation="team-1-role">Chief Solar Design Engineer</p>
+                </div>
+
+                <!-- Team Member 2 -->
+                <div class="team-card glass-card">
+                    <div class="team-avatar">
+                        <img src="images/worker.png" style="filter: saturate(1.2) brightness(0.95);" alt="Field Operations Engineer">
+                    </div>
+                    <h3 data-translation="team-2-name">Eng. Saeed Al-Nuaimi</h3>
+                    <p data-translation="team-2-role">Head of Field Operations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       CONTACT & INQUIRY FORM (with Google Maps)
+       ========================================== -->
+    <section class="contact" id="contact">
+        <div class="container contact-grid">
+            <div class="contact-info-column">
+                <div>
+                    <span class="contact-subtitle" data-translation="contact-tag">Get in Touch</span>
+                    <h2 data-translation="contact-heading">Plan Your Clean Energy System</h2>
+                    <p data-translation="contact-paragraph">Get a free, engineering-first consultation. Our expert team will design an ideal solar model customized for your precise structure or land conditions.</p>
+                    
+                    <div class="info-item-list">
+                        <!-- Location -->
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a8 8 0 0 0-8 8c0 5.25 8 12 8 12s8-6.75 8-12a8 8 0 0 0-8-8z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div class="info-card-details">
+                                <h4 data-translation="info-loc-title">Location</h4>
+                                <p data-translation="info-loc-desc">Industrial Area 13, Sharjah, United Arab Emirates</p>
+                            </div>
+                        </div>
+                        <!-- Email -->
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div class="info-card-details">
+                                <h4 data-translation="info-email-title">Email Us</h4>
+                                <a href="mailto:info@shamsalofuq.ae">info@shamsalofuq.ae</a>
+                            </div>
+                        </div>
+                        <!-- Telephone -->
+                        <div class="info-card">
+                            <div class="info-card-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            </div>
+                            <div class="info-card-details">
+                                <h4 data-translation="info-phone-title">Call Our Experts</h4>
+                                <a href="tel:+97165000000">+971 6 500 0000</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Google Map Iframe embedded beautifully -->
+                <div class="map-wrapper">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.721495914619!2d55.4526978!3d25.3135759!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5f4b23b7e77b%3A0xe54e6ff175ff41b4!2sIndustrial%20Area%2013%20-%20Sharjah!5e0!3m2!1sen!2sae!4v1717012345678!5m2!1sen!2sae" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+
+            <!-- Floating Glass Form -->
+            <div class="glass-card contact-form-wrap">
+                <div class="form-success-alert" id="form-success-box" data-translation="form-success-text">
+                    Thank you! Your quote request has been received. Our energy consultants will contact you within 24 hours.
+                </div>
+                
+                <form id="quote-request-form" onsubmit="handleFormSubmit(event)">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <input type="text" class="form-input" id="form-name" placeholder=" " required>
+                            <label class="form-label" for="form-name" data-translation="form-label-name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" class="form-input" id="form-email" placeholder=" " required>
+                            <label class="form-label" for="form-email" data-translation="form-label-email">Email Address</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" class="form-input" id="form-phone" placeholder=" " required>
+                        <label class="form-label" for="form-phone" data-translation="form-label-phone">Phone Number</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" class="form-input" id="form-subject" placeholder=" ">
+                        <label class="form-label" for="form-subject" data-translation="form-label-subject">Product or Service of Interest</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea class="form-input" id="form-message" placeholder=" " required></textarea>
+                        <label class="form-label" for="form-message" data-translation="form-label-message">Describe Your Project Space / Energy Goals</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; border-radius: 10px;" data-translation="form-submit-btn">Send Design Inquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+       FOOTER
+       ========================================== -->
+    <footer>
+        <div class="container footer-grid">
+            <!-- Brand Column -->
+            <div class="footer-logo-desc">
+                <a href="#" class="logo-wrap">
+                    <div class="logo-img-wrapper">
+                        <img src="images/logo.jpg" alt="Shams Al Ofuq Logo" class="logo-img">
+                    </div>
+                </a>
+                <p data-translation="footer-tagline">Accelerating eco-conscious industrial grids across Sharjah and the wider UAE through cutting-edge solar power hardware.</p>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-links">
+                <h4 data-translation="footer-links-title">Quick Links</h4>
+                <ul>
+                    <li><a href="#" data-translation="nav-home">Home</a></li>
+                    <li><a href="#about" data-translation="nav-about">About Us</a></li>
+                    <li><a href="#solutions" data-translation="nav-solutions">Solutions</a></li>
+                    <li><a href="#contact" data-translation="nav-contact">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <!-- Miniature Project Photo Gallery -->
+            <div class="footer-gallery">
+                <h4 data-translation="footer-gallery-title">Field Projects</h4>
+                <div class="footer-gallery-grid">
+                    <!-- Project Thumbs from your uploaded actual panel pictures -->
+                    <div class="footer-gallery-thumb">
+                        <img src="images/project_1.jpg" alt="Sharjah Desert Solar Arrays">
+                    </div>
+                    <div class="footer-gallery-thumb">
+                        <img src="images/project_2.jpg" alt="Solar Setup UAE">
+                    </div>
+                    <div class="footer-gallery-thumb">
+                        <img src="images/project_3.jpg" alt="Sharjah Mountain Grid Panels">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-bottom">
+            <p>&copy; 2026 SHAMS AL OFUQ. <span data-translation="footer-copy">All Rights Reserved. Located in Sharjah, UAE.</span></p>
+            <!-- Clean social link list -->
+            <div class="social-row">
+                <a href="#" class="social-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                </a>
+                <a href="#" class="social-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                </a>
+                <a href="#" class="social-circle">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+       VANILLA JAVASCRIPT
+       ========================================== -->
+    <script>
+        // ==========================================
+        // TRANSLATION DICTIONARY (Bilingual Support)
+        // ==========================================
+        const translations = {
+            'en': {
+                'nav-home': 'Home',
+                'nav-about': 'About Us',
+                'nav-solutions': 'Solutions',
+                'nav-reviews': 'Reviews',
+                'nav-contact': 'Contact Us',
+                'hero-badge-text': 'Sharjah, UAE Energy Partner',
+                'hero-heading': 'Powering the Future with <span class="accent-gradient-text">Solar Energy</span>',
+                'hero-subheading': 'Shams Al Ofuq Energy Solutions L.L.C. engineers state-of-the-art solar configurations tailored for desert landscapes and industrial facilities across the UAE.',
+                'hero-cta-primary': 'Request a Free Quote',
+                'hero-cta-secondary': 'Explore Solutions',
+                'about-badge-sub': 'Clean Energy',
+                'about-section-tag': 'Empowering Sharjah',
+                'about-heading': 'Providing reliable, sustainable solar energy networks since inception',
+                'about-paragraph-1': 'Located in the vibrant business hub of Sharjah, UAE, Shams Al Ofuq Energy Solutions L.L.C. stands at the forefront of the green revolution. We customize robust photovoltaic systems, battery storages, and advanced microgrids engineered to withstand high temperatures and optimize efficiency.',
+                'pillar-1-title': 'Engineered to Last',
+                'pillar-1-desc': 'Built with desert-grade durability to operate in high-temperature environments.',
+                'pillar-2-title': 'Maximum Efficiency',
+                'pillar-2-desc': 'State of the art solar arrays maximizing kilowatt-hour return on your assets.',
+                'solutions-tag': 'Optimized Products',
+                'solutions-heading': 'Our Flagship Solar Systems',
+                'solutions-subheading': 'Choose high-efficiency solar hardware designed to unlock renewable power capacity for commercial, residential, or off-grid purposes.',
+                'product-1-tag': 'Industrial',
+                'product-1-price': 'AED 12,500',
+                'product-1-title': 'Al Ofuq Solar PV Array - 450W',
+                'product-1-desc': 'A premium mono-crystalline solar module designed for maximum energy generation under intense Gulf desert ambient heat levels.',
+                'product-cta': 'Inquire Now',
+                'product-2-tag': 'Hybrid / Storage',
+                'product-2-price': 'AED 24,900',
+                'product-2-title': 'SmartGrid Lithium Storage (15kWh)',
+                'product-2-desc': 'Intelligent, space-efficient battery reserve providing uninterrupted off-grid capability and load shifting logic for smart microgrids.',
+                'product-3-tag': 'Utility / Control',
+                'product-3-price': 'AED 8,200',
+                'product-3-title': 'Al Ofuq High-Efficiency Inverter',
+                'product-3-desc': 'State of the art power converter incorporating advanced MPPT algorithms for ultimate solar harvesting yields and smart grid connectivity.',
+                'reviews-tag': 'Customer Feedback',
+                'reviews-heading': 'Trusted by UAE Enterprises',
+                'reviews-subheading': 'Here is what industrial managers and residential owners in Sharjah say about our solar energy installation quality.',
+                'review-1-text': '"Shams Al Ofuq transformed our factory energy plan completely. Our power bill decreased by 40% in just three months. High professionalism and expert engineering team in Sharjah!"',
+                'review-1-name': 'Tariq Al-Mansoori',
+                'review-1-title': 'Factory Operations Director, Sharjah',
+                'review-2-text': '"Outstanding service! The off-grid desert solar solution is robust and operates perfectly. They handled approvals, logistics, and engineering beautifully."',
+                'review-2-name': 'Fatima Al-Hashimi',
+                'review-2-title': 'Sustainable Ranch Owner, Sharjah',
+                'team-tag': 'Our Experts',
+                'team-heading': 'Meet Our Engineers',
+                'team-subheading': 'A team of certified sustainable energy engineering professionals delivering clean grids across Sharjah.',
+                'team-1-name': 'Eng. Youssef Mahmoud',
+                'team-1-role': 'Chief Solar Design Engineer',
+                'team-2-name': 'Eng. Saeed Al-Nuaimi',
+                'team-2-role': 'Head of Field Operations',
+                'contact-tag': 'Get in Touch',
+                'contact-heading': 'Plan Your Clean Energy System',
+                'contact-paragraph': 'Get a free, engineering-first consultation. Our expert team will design an ideal solar model customized for your precise structure or land conditions.',
+                'info-loc-title': 'Location',
+                'info-loc-desc': 'Industrial Area 13, Sharjah, United Arab Emirates',
+                'info-email-title': 'Email Us',
+                'info-phone-title': 'Call Our Experts',
+                'form-success-text': 'Thank you! Your quote request has been received. Our energy consultants will contact you within 24 hours.',
+                'form-label-name': 'Your Name',
+                'form-label-email': 'Email Address',
+                'form-label-phone': 'Phone Number',
+                'form-label-subject': 'Product or Service of Interest',
+                'form-label-message': 'Describe Your Project Space / Energy Goals',
+                'form-submit-btn': 'Send Design Inquiry',
+                'footer-tagline': 'Accelerating eco-conscious industrial grids across Sharjah and the wider UAE through cutting-edge solar power hardware.',
+                'footer-links-title': 'Quick Links',
+                'footer-gallery-title': 'Field Projects',
+                'footer-copy': 'All Rights Reserved. Located in Sharjah, UAE.'
+            },
+            'ar': {
+                'nav-home': 'الرئيسية',
+                'nav-about': 'من نحن',
+                'nav-solutions': 'حلولنا',
+                'nav-reviews': 'الآراء',
+                'nav-contact': 'اتصل بنا',
+                'hero-badge-text': 'شريك الطاقة المعتمد في الشارقة، الإمارات',
+                'hero-heading': 'نمكّن المستقبل عبر <span class="accent-gradient-text">الطاقة الشمسية</span>',
+                'hero-subheading': 'تقوم شركة شمس الأفق لحلول الطاقة ش.ذ.م.م بتصميم وتركيب أحدث أنظمة الطاقة الشمسية الملائمة للبيئة الصحراوية والمجمعات الصناعية في دولة الإمارات.',
+                'hero-cta-primary': 'اطلب عرض أسعار مجاني',
+                'hero-cta-secondary': 'اكتشف حلولنا',
+                'about-badge-sub': 'طاقة نظيفة',
+                'about-section-tag': 'تمكين الشارقة رائدة الاستدامة',
+                'about-heading': 'نوفر شبكات طاقة شمسية مستدامة وموثوقة منذ التأسيس',
+                'about-paragraph-1': 'تقع شركة شمس الأفق لحلول الطاقة ش.ذ.م.م في المركز التجاري النابض بإمارة الشارقة، دولة الإمارات العربية المتحدة، وتقف في طليعة الثورة الخضراء. نحن نصمم أنظمة طاقة ضوئية وبطاريات تخزين ذكية تتكيف مع درجات الحرارة العالية بكفاءة استثنائية.',
+                'pillar-1-title': 'مقاومة الظروف القاسية',
+                'pillar-1-desc': 'مصممة بمتانة فائقة لتعمل بكفاءة تحت درجات الحرارة الصحراوية المرتفعة.',
+                'pillar-2-title': 'أعلى مستويات الكفاءة',
+                'pillar-2-desc': 'ألواح شمسية متطورة تضمن أقصى عائد إنتاجي لكل كيلوواط من أصولك.',
+                'solutions-tag': 'منتجاتنا المحسنة',
+                'solutions-heading': 'أنظمتنا الشمسية الرائدة',
+                'solutions-subheading': 'اختر أفضل قطع ومعدات الطاقة الشمسية المصممة لفتح آفاق الطاقة المتجددة للاستخدامات التجارية والسكنية وخارج الشبكة.',
+                'product-1-tag': 'صناعي',
+                'product-1-price': '12,500 درهم',
+                'product-1-title': 'مصفوفة ألواح الأفق الشمسية - 450 واط',
+                'product-1-desc': 'ألواح أحادية البلورة ممتازة مصممة لتوليد أقصى قدر من الطاقة الكهربائية تحت مستويات الحرارة العالية لصحراء الخليج.',
+                'product-cta': 'استفسر الآن',
+                'product-2-tag': 'هجين / تخزين',
+                'product-2-price': '24,900 درهم',
+                'product-2-title': 'خزان بطاريات الليثيوم الذكي (15 كيلوواط/س)',
+                'product-2-desc': 'نظام تخزين بطاريات ذكي وفعال لتوفير طاقة مستمرة خارج الشبكة والتحكم بالأحمال في الشبكات الذكية.',
+                'product-3-tag': 'تجاري / تحكم',
+                'product-3-price': '8,200 درهم',
+                'product-3-title': 'محول الأفق عالي الكفاءة (Inverter)',
+                'product-3-desc': 'محول طاقة فائق الجودة يحتوي على خوارزميات MPPT متطورة لتحقيق أقصى استغلال وإنتاج للطاقة الشمسية مع ربط ذكي بالشبكة.',
+                'reviews-tag': 'آراء العملاء',
+                'reviews-heading': 'موضع ثقة الشركات الإماراتية',
+                'reviews-subheading': 'إليك ما يقوله مدراء المصانع وأصحاب المشاريع السكنية في الشارقة حول جودة تركيباتنا للطاقة الشمسية.',
+                'review-1-text': '"غيرت شركة شمس الأفق خطة الطاقة لمصنعنا بالكامل. انخفضت فاتورة الكهرباء لدينا بنسبة 40% في ثلاثة أشهر فقط. احترافية عالية وفريق هندسي خبير في الشارقة!"',
+                'review-1-name': 'طارق المنصوري',
+                'review-1-title': 'مدير العمليات بالمصنع، الشارقة',
+                'review-2-text': '"خدمة ممتازة للغاية! نظام الطاقة الشمسية الصحراوي خارج الشبكة يعمل بكفاءة ودون أي انقطاع. لقد تولوا كافة الموافقات اللوجستية والهندسية بامتياز."',
+                'review-2-name': 'فاطمة الهاشمي',
+                'review-2-title': 'صاحبة مزرعة مستدامة، الشارقة',
+                'team-tag': 'خبراؤنا',
+                'team-heading': 'مهندسو شمس الأفق',
+                'team-subheading': 'نخبة من المهندسين المعتمدين والمحترفين لتقديم شبكات طاقة خضراء ذكية في الشارقة.',
+                'team-1-name': 'المهندس يوسف محمود',
+                'team-1-role': 'كبير مهندسي تصميم الأنظمة الشمسية',
+                'team-2-name': 'المهندس سعيد النعيمي',
+                'team-2-role': 'رئيس قسم العمليات الميدانية',
+                'contact-tag': 'تواصل معنا',
+                'contact-heading': 'خطط لنظام طاقتك النظيفة',
+                'contact-paragraph': 'احصل على استشارة هندسية مجانية. سيقوم فريق الخبراء لدينا بتصميم نظام طاقة شمسية مثالي مخصص لمنشأتك أو مساحتك الأرضية بدقة.',
+                'info-loc-title': 'موقعنا',
+                'info-loc-desc': 'المنطقة الصناعية 13، الشارقة، الإمارات العربية المتحدة',
+                'info-email-title': 'راسلنا إلكترونياً',
+                'info-phone-title': 'اتصل بخبرائنا',
+                'form-success-text': 'شكرًا لك! تم استلام طلبك بنجاح. سيتواصل معك مستشارو الطاقة لدينا خلال 24 ساعة.',
+                'form-label-name': 'الاسم الكامل',
+                'form-label-email': 'البريد الإلكتروني',
+                'form-label-phone': 'رقم الهاتف',
+                'form-label-subject': 'المنتج أو الخدمة المطلوبة',
+                'form-label-message': 'صف طبيعة مشروعك أو مساحتك أو أهدافك من الطاقة',
+                'form-submit-btn': 'إرسال طلب الاستشارة الهندسية',
+                'footer-tagline': 'نسرع توفير الشبكات الصناعية الصديقة للبيئة في الشارقة وكافة أنحاء الإمارات عبر أحدث تقنيات وحلول الطاقة الشمسية.',
+                'footer-links-title': 'روابط سريعة',
+                'footer-gallery-title': 'مشاريعنا الميدانية',
+                'footer-copy': 'جميع الحقوق محفوظة. مقرنا الرئيسي في الشارقة، الإمارات العربية المتحدة.'
+            }
+        };
+
+        let currentLang = 'en';
+
+        // Initialize language
+        function setLanguage(lang) {
+            currentLang = lang;
+            const htmlElement = document.documentElement;
+            htmlElement.setAttribute('lang', lang);
+            htmlElement.setAttribute('dir', lang === 'ar' ? 'rtl' : 'ltr');
+            
+            // Switch document base font family automatically
+            if(lang === 'ar') {
+                htmlElement.style.setProperty('--font-family', 'var(--font-arabic)');
+                document.getElementById('lang-text').innerText = 'English';
+            } else {
+                htmlElement.style.setProperty('--font-family', 'var(--font-english)');
+                document.getElementById('lang-text').innerText = 'العربية';
+            }
+
+            // Loop and translate all elements
+            const elements = document.querySelectorAll('[data-translation]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-translation');
+                if (translations[lang] && translations[lang][key]) {
+                    element.innerHTML = translations[lang][key];
+                }
+            });
+
+            // Adjust placeholders dynamically
+            document.getElementById('form-name').setAttribute('placeholder', ' ');
+            document.getElementById('form-email').setAttribute('placeholder', ' ');
+            document.getElementById('form-phone').setAttribute('placeholder', ' ');
+            document.getElementById('form-subject').setAttribute('placeholder', ' ');
+            document.getElementById('form-message').setAttribute('placeholder', ' ');
+        }
+
+        function toggleLanguage() {
+            const nextLang = currentLang === 'en' ? 'ar' : 'en';
+            setLanguage(nextLang);
+        }
+
+        // ==========================================
+        // DYNAMIC NAV SCROLL EFFECTS & MENUS
+        // ==========================================
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile drawer toggle
+        function toggleMobileMenu() {
+            const menuToggle = document.getElementById('menu-toggle-btn');
+            const navLinks = document.getElementById('nav-links');
+            menuToggle.classList.toggle('active');
+            navLinks.classList.toggle('active');
+        }
+
+        // Close mobile drawer on link click
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('menu-toggle-btn').classList.remove('active');
+                document.getElementById('nav-links').classList.remove('active');
+            });
+        });
+
+        // ==========================================
+        // CONTACT FORM LOGIC
+        // ==========================================
+        function openFormForProduct(productName) {
+            const formSection = document.getElementById('contact');
+            const subjectField = document.getElementById('form-subject');
+            
+            // Set input value
+            subjectField.value = currentLang === 'ar' ? `استفسار حول: ${productName}` : `Inquiry about: ${productName}`;
+            
+            // Trigger floating label lift
+            subjectField.dispatchEvent(new Event('input', { bubbles: true }));
+            
+            // Smooth scroll to form
+            formSection.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            const form = document.getElementById('quote-request-form');
+            const successBox = document.getElementById('form-success-box');
+            
+            // Collect fields (simulation)
+            const name = document.getElementById('form-name').value;
+            const email = document.getElementById('form-email').value;
+            const phone = document.getElementById('form-phone').value;
+            
+            console.log("Form Submitted Successfully:", { name, email, phone });
+
+            // Display success alert
+            successBox.style.display = 'block';
+            form.reset();
+
+            // Auto-hide alert after 8 seconds
+            setTimeout(() => {
+                successBox.style.display = 'none';
+            }, 8000);
+        }
+
+        // Run default language load
+        document.addEventListener('DOMContentLoaded', () => {
+            setLanguage('en');
+        });
+    </script>
+</body>
+</html>
